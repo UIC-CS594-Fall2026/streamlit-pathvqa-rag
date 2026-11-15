@@ -1,0 +1,10 @@
+streamlit>=1.42
+numpy>=1.26
+Pillow>=10.4
+python-dotenv>=1.0
+ollama>=0.5
+faiss-cpu>=1.8
+datasets>=3.2
+torch>=2.3
+transformers>=4.47
+safetensors>=0.4
