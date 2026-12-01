@@ -249,7 +249,7 @@ The associated target image appeared in the hybrid top five for 2.6% of the 500 
 
 ## Video Demonstration
 
-Video: (link to be added)
+Video: [Google Drive](https://drive.google.com/file/d/1RfYY08joTkGSpc9MN-8XHP1M-Hgvdb5C/view?usp=sharing)
 
 ## AI Usage
 
