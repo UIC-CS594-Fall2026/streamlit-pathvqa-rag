@@ -1,6 +1,6 @@
 # CS 594 Programming Project
 
-Author: [Your Name]
+Author: Yash Dhore
 
 ## Project Description
 
